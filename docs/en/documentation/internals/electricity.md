@@ -22,7 +22,7 @@ Conceptually similar to consumer nodes except that they have a callback called w
 An electric network is just the set of all nodes that are connected to at least one other node in the set. Each edge between nodes can have one of two properties: a power limit and unidirectionality. The power limit limits how much power can flow through that edge, and unidirectionality only allows electricity to flow through that edge in one direction.
 
 ## Network ticking
-The electricity tick is split into three parts: the consumer tick, the acceptor tick, and the producer tick. Every tick, the network first checks if there is a consumer snapshot; if there is, it skips the consumer tick and goes straight to the acceptor tick. Otherwise, it first executes the consumer tick, stores the results in a new snapshot, and then only executes the acceptor tick.
+The electricity tick is split into three parts: the consumer tick, the acceptor tick, and the update tick. Every tick, the network first checks if there is a consumer snapshot; if there is, it skips the consumer tick and goes straight to the acceptor tick. Otherwise, it first executes the consumer tick, stores the results in a new snapshot, and then only executes the acceptor tick.
 
 ### Consumer snapshots
 This is the main performance-increasing part of the electric tick. Since producers and consumers specify *power* (watts) instead of *energy* (joules), electricity can be modeled as a flow instead of discrete units. Thus, assuming that production and consumption does not change, the result of the flow calculations can be cached until the inputs *do* change, greatly improving performance.
@@ -58,8 +58,8 @@ Conceptually similar to the consumer tick:
         4. Call the acceptor's callback with the delivered power.
         5. If the acceptor still has allocated energy left, continue with the next producer. Otherwise continue with the next acceptor.
 
-### Producer tick
-This just notifies the producers of how much energy was consumed that tick.
+### Update tick
+This just notifies the producers of how much energy was consumed that tick, and notifies consumers that were updated of their update.
 
 ## Electric blocks
 You may have noticed a suspicious absence of Minecraft related terms in this article, such as "block" and "item" and "waxed weathered cut copper stairs". This is because electric blocks are completely separate from electric networks. The main reason is that electric blocks can and often do hold more than one electric node. The job of the electric block is twofold: hold nodes and hold ports. What is a port you ask? Well it's a physical representation of an electric node. As of the time of writing, it is represented by a square rotated by 45 degrees, like this consumer node:

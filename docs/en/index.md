@@ -1,3 +1,6 @@
+[![Latest Rebar](https://img.shields.io/github/v/release/pylonmc/rebar?style=flat-square&label=rebar)](https://github.com/pylonmc/rebar/releases/latest)
+[![Latest Pylon](https://img.shields.io/github/v/release/pylonmc/pylon?style=flat-square&label=pylon)](https://github.com/pylonmc/pylon/releases/latest)
+
 Pylon is an upcoming Minecraft Java technology plugin that will hugely expand vanilla gameplay with new content: electricity, diesel machines, new fluid pipes and fluids, logistics, useful tools and weapons, and much, much more!
 
 Pylon is built using Rebar a powerful framework that allows adding custom blocks, items, researches, etc. Rebar also implements complex systems such as fluid handling logic and cargo routing. **Pylon is actually a Rebar addon**.

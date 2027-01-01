@@ -131,3 +131,6 @@ See the [docs contribution guide](documentation/contributing/contributing-to-doc
 - [x] Contributing to docs
 - [ ] Contributing guidelines (including AI usage)
 
+## Other stuff to document somewhere
+- unsafe methods in virtual inventories, when to use them
+

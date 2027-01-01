@@ -47,7 +47,7 @@ createFluidPoint(FluidPointType.OUTPUT, BlockFace.SOUTH, context, false, 0.6F);
 You can find the full list of available overloads in the [FluidRebarBlock docs](https://pylonmc.github.io/rebar/docs/javadoc/io/github/pylonmc/rebar/block/interfaces/FluidRebarBlock.html).
 
 !!! info "Multiple inputs/outputs"
-    Your block can only have one input and one output. If you need to have more than one input/output for a machine, consider making your machine a multiblock and using [fluid hatches](fluid-hatches.md).
+    Your block can only have one input and one output. If you need to have more than one input/output for a machine, consider making your machine a multiblock and using [fluid hatches](../multiblocks/interacting-with-components.md#fluid-hatches).
 
 ---
 

@@ -137,14 +137,14 @@ Then:
 
 1. Write your content using [Markdown syntax](https://guides.github.com/features/mastering-markdown/)
 2. Save the file
-3. Preview your changes (see [Step 5](#step-5-previewing-your-changes))
+3. Preview your changes (see [Step 6](#step-6-previewing-your-changes))
 
 ### 5.3 Editing an existing page
 
 1. Open the file you want to edit in your code editor
 2. Make your changes
 3. Save the file
-4. Preview your changes (see [Step 5](#step-5-previewing-your-changes))
+4. Preview your changes (see [Step 6](#step-6-previewing-your-changes))
 
 ### 5.4 Adding images
 
@@ -237,7 +237,7 @@ That's it! Your changes will be reviewed by the maintainers. If everything looks
 
 If you have already submitted a pull request but need to make changes (for example, if a reviewer requested changes), you can do that easily.
 
-Just repeat [Step 4](#step-4-making-your-changes) through [Step 6](#step-6-committing-and-pushing-your-changes) to make and commit your changes.
+Just repeat [Step 5](#step-5-making-your-changes) through [Step 7](#step-7-committing-and-pushing-your-changes) to make and commit your changes.
 
 The pull request will automatically update to include your new changes until it has been merged or closed.
 

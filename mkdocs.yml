@@ -68,6 +68,11 @@ nav:
           - Custom config adapters: documentation/reference/configs/custom-config-adapters.md
       - Language system:
         - Tags: documentation/reference/language-system/tags.md
+    - Resource packs:
+      - Tutorial: documentation/resource-packs/tutorial.md
+      - Items: documentation/resource-packs/items.md
+      - Blocks: documentation/resource-packs/blocks.md
+      - Armor: documentation/resource-packs/armor.md
     - Internals:
       - Data-oriented interfaces: documentation/internals/data-oriented-interfaces.md
       - Fluids: documentation/internals/fluids.md

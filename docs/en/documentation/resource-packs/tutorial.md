@@ -61,7 +61,7 @@ Once you have added some assets, you will need to generate the resource pack.
 
 And you're done!
 
-## Appendinx: Pack generator settings
+## Appendix: Pack generator settings
 
 The `input/settings.json` contains settings for the pack generator.
 

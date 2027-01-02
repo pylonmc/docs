@@ -35,7 +35,7 @@ Before using the Rebar pack generator, you need:
 6. Open `input/pack.mcmeta` and replace 'REPLACE_ME' with your addon name. ([Here](https://minecraft.wiki/w/Pack.mcmeta) is an explanation of `pack.mcmeta`)
 7. Open `input/settings.json` and replace 'REPLACE_ME' with your addon name
 8. Replace `input/pack.png` with an icon for your resource pack
-9. Create a folder `input/assets`, then a folder `input/assets/<your addon name>`. This is where all the assets for your resource packwill go.
+9. Create a folder `input/assets`, then a folder `input/assets/<your addon name>`. This is where all the assets for your resource pack will go.
 
 ## Adding assets
 
@@ -61,7 +61,7 @@ Once you have added some assets, you will need to generate the resource pack.
 
 And you're done!
 
-## Appendinx: Pack generator settings
+## Appendix: Pack generator settings
 
 The `input/settings.json` contains settings for the pack generator.
 

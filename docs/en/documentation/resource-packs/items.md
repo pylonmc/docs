@@ -9,11 +9,11 @@ More complicated items may have additional custom model data aside from the ID, 
 !!! note "Subdirectories"
     If you need to put a file under `input/assets/<addon>/<some_folder>`, you can *also* put the file under any subfolder.
 
-    For example, if you need to create a file `bruh.json` under `input/assets/Pylon/items`, the following locations are valid:
+    For example, if you need to create a file `bruh.json` under `input/assets/pylon/items`, the following locations are valid:
     
-    - `input/assets/Pylon/items/bruh.json`
-    - `input/assets/Pylon/items/ui/bruh.json`
-    - `input/assets/Pylon/items/ui/bruhs/bruh.json`
+    - `input/assets/pylon/items/bruh.json`
+    - `input/assets/pylon/items/ui/bruh.json`
+    - `input/assets/pylon/items/ui/bruhs/bruh.json`
     - ...etc
 
 ## Item models/textures
@@ -67,7 +67,7 @@ Uses a single texture.
 That's it!
 
 !!! tip
-  It is recommended to keep your subfolders in sync. For example, if your definition is located at `input/assets/pylon/items/ui/background.json`, your texture should be at `input/assets/pylon/textures/item/ui/background.png`. This helps with finding corresponding textures and definitions easily. However, it is not mandatory.
+  It is recommended to keep your subfolders in sync. For example, if your definition is located at `input/assets/rebar/items/ui/background.json`, your texture should be at `input/assets/rebar/textures/item/ui/background.png`. This helps with finding corresponding textures and definitions easily. However, it is not mandatory.
 
 ### Simple Model
 
@@ -163,6 +163,6 @@ Allows you to take advantage of [item model definitions]. Used for more complex 
 [custom model data]: https://minecraft.wiki/w/Data_component_format#custom_model_data
 [advanced tooltips]: https://minecraft.wiki/w/Debug_hotkey#List_of_debug_hotkeys
 
-[confetti popper]: https://github.com/pylonmc/pylon-resource-pack/tree/input/assets/pylon/items/tools/confetti_popper.json
+[confetti popper]: https://github.com/pylonmc/pylon-resource-pack/tree/main/input/assets/pylon/items/tools/confetti_popper.json
 
 [Blockbench]: https://www.blockbench.net/

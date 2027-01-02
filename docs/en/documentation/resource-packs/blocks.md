@@ -569,7 +569,7 @@ Shows a custom model but cannot handle any custom model data logic.
     ```json
         {
             "author": "Pandicka",
-            "vanilla": "minecraft:copper_horse_armor"
+            "vanilla": "minecraft:cauldron"
         }
     ```
     
@@ -686,6 +686,6 @@ Allows you to take advantage of more complicated Rebar blocks with block states.
 [custom model data]: https://minecraft.wiki/w/Data_component_format#custom_model_data
 [advanced tooltips]: https://minecraft.wiki/w/Debug_hotkey#List_of_debug_hotkeys
 
-[confetti popper]: https://github.com/pylonmc/pylon-resource-pack/tree/input/assets/pylon/items/tools/confetti_popper.json
+[confetti popper]: https://github.com/pylonmc/pylon-resource-pack/tree/main/input/assets/pylon/items/tools/confetti_popper.json
 
 [Blockbench]: https://www.blockbench.net/
